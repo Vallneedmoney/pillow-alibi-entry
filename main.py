@@ -15,8 +15,8 @@ OUTPUT = os.path.join(OUTPUT_DIR, "entry.txt")
 
 def main():
     os.makedirs(OUTPUT_DIR, exist_ok=True)
-    with open(OUTPUT, "w", encoding="utf-8", newline="\n") as f:
-        f.write(LINE + "\n")
+    with open(OUTPUT, "w", encoding="utf-8", newline="") as f:
+        f.write(LINE)
 
 
 if __name__ == "__main__":
