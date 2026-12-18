@@ -1,21 +1,17 @@
-"""The Pillow's Alibi: One Funny Line.
+"""The Pillow's Alibi: One Funny Line — make.fun bounty entry.
 
-Writes one line, spoken by the pillow defending itself for making its
-owner late, to /output/entry.txt. Stdlib only, deterministic.
+Repository: Vallneedmoney/pillow-alibi-entry
+Writes the single entry line to /output/entry.txt (UTF-8, no trailing newline).
 """
+
 import os
 
-LINE = (
-    "You flipped me at 3 a.m. for the cold side \u2014 that was a free "
-    "trial, and it auto-renewed until nine."
-)
-OUTPUT_DIR = "/output"
-OUTPUT = os.path.join(OUTPUT_DIR, "entry.txt")
+LINE = "You flipped me at 3 a.m. for the cold side — that was a free trial, and it auto-renewed until nine."
 
 
 def main():
-    os.makedirs(OUTPUT_DIR, exist_ok=True)
-    with open(OUTPUT, "w", encoding="utf-8", newline="") as f:
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
         f.write(LINE)
 
 
